@@ -1,0 +1,15 @@
+[package]
+name = "tcp_scanner"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+
+[[bin]]
+name = "tcp_scanner"
+path = "src/main.rs"
+
+[[bin]]
+name = "server"
+path = "src/server.rs"
